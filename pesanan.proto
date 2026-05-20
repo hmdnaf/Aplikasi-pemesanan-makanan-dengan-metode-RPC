@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+message PesananRequest {
+string nama_makanan = 1;
+int32 jumlah = 2;
+string jenis_pesanan = 3;
+string nomor_meja = 4;
+string pembayaran = 5;
+}
+
+message StatusResponse {
+string id_pesanan = 1;
+string status = 2;
+string pesan = 3;
+}
+
+message StatusRequest {
+string id_pesanan = 1;
+}
+
+message CekResponse {
+string status = 1;
+}
+
+service LayananPesanMakanan {
+rpc KirimPesanan (PesananRequest) returns (StatusResponse) {}
+rpc CekStatus (StatusRequest) returns (CekResponse) {}
+}

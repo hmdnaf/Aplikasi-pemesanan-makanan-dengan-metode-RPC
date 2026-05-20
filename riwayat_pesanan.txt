@@ -1,0 +1,4 @@
+ID: 1779267657, Makanan: 2 Pisang Goreng, Tipe: Makan di tempat, Meja: 2, Bayar: QRIS BRImo
+ID: 1779267680, Makanan: 2 Mie Goreng, Tipe: Bawa pulang, Meja: -, Bayar: QRIS BRImo
+ID: 1779268088, Makanan: 3 Pisang Goreng, Tipe: Makan di tempat, Meja: 3, Bayar: Cash
+ID: 1779268097, Makanan: 2 Pisang Goreng, Tipe: Bawa pulang, Meja: -, Bayar: QRIS BRImo
